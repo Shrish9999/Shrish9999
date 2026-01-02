@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Shrish Tiwari 👋
 
-<!--
-**Shrish9999/Shrish9999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack Developer Intern** at Kuchoriya TechSoft. I build scalable web apps and love experimenting with AI integrations.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Frontend:** React.js, Tailwind CSS, Framer Motion
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, SQL
+- **Tools:** Docker, Postman, Git, Vercel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Highlights
+- 🤖 **AI-Powered Code Reviewer:** Built a MERN app that uses AI to analyze code.
+- 📱 **Food Discovery App:** Created a visual-first platform for foodies.
+- 🎓 B.Tech in Computer Engineering (2024).
+- 🏆 Volleyball Runner-up & Event Organizer.
+
+---
+*Always open to collaborating on MERN stack or AI projects!*
